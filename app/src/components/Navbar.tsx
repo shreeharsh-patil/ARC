@@ -16,7 +16,7 @@ export default function Navbar() {
                 <img
                     src="/logo.png"
                     alt="ARC Logo"
-                    className="h-20 md:h-24 w-auto object-contain drop-shadow-lg brightness-0 invert"
+                    className="h-24 md:h-32 w-auto object-contain drop-shadow-xl"
                 />
             </Link>
 
