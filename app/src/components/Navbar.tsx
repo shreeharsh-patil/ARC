@@ -14,7 +14,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link href="/" className="cursor-pointer ml-10">
                 <img
-                    src="/logo.png"
+                    src="/logo-v2.png"
                     alt="ARC Logo"
                     className="h-24 md:h-32 w-auto object-contain drop-shadow-xl"
                 />
