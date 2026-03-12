@@ -5,44 +5,44 @@ import FadeInSection from "./FadeInSection";
 
 const members = [
   {
-    name: "Shreeharsh Patil",
-    role: "Founder · Systems Lead",
-    department: "AIRFRAME",
-    bio: "Leads airframe architecture and systems integration. Obsessed with squeezing every gram of efficiency from each design iteration.",
-    initials: "SP",
+    name: "Aden Fernandes",
+    role: "Deep Learning & AI Engineer",
+    department: "AI / CV",
+    bio: "Specialises in deep learning for computer vision and autonomous navigation systems. Core contributor to the GPS-denied and SAR drone projects.",
+    initials: "AF",
     index: "01",
   },
   {
-    name: "Member 2",
-    role: "Co-Founder · Flight Software",
-    department: "AVIONICS",
-    bio: "Develops the embedded firmware and autopilot stack. Passionate about reliable, real-time flight control algorithms.",
-    initials: "M2",
+    name: "Yash Shaw",
+    role: "Aerospace & UAV Engineer",
+    department: "UAV",
+    bio: "Expert in autonomous systems and sensor fusion. Leads UAV aerodynamics, control system design, and flight-testing operations.",
+    initials: "YS",
     index: "02",
   },
   {
-    name: "Member 3",
-    role: "Propulsion Engineer",
-    department: "PROPULSION",
-    bio: "Handles motor selection, ESC tuning, and battery optimisation across all ARC platforms.",
-    initials: "M3",
+    name: "Alister Fernandes",
+    role: "Robotics Lead",
+    department: "EMBEDDED",
+    bio: "Drives PCB design and embedded systems development across all ARC platforms. Ensures tight hardware-software integration on every build.",
+    initials: "AlF",
     index: "03",
   },
   {
-    name: "Member 4",
-    role: "FPV Pilot · Test & Evaluation",
-    department: "TEST",
-    bio: "Pushes the airframes to their limits during field trials, feeding real-world data back into the design loop.",
-    initials: "M4",
+    name: "Snidon Andrade",
+    role: "Software Engineer",
+    department: "SOFTWARE",
+    bio: "Full-stack development and system integration. Builds the ground-control interfaces and data pipelines supporting ARC's drone fleet.",
+    initials: "SA",
     index: "04",
   },
 ];
 
 const deptColor: Record<string, string> = {
-  AIRFRAME:  "text-white       border-white/30       bg-white/5",
-  AVIONICS:  "text-sky-400     border-sky-400/30     bg-sky-400/5",
-  PROPULSION:"text-yellow-400  border-yellow-400/30  bg-yellow-400/5",
-  TEST:      "text-green-400   border-green-400/30   bg-green-400/5",
+  "AI / CV":  "text-sky-400     border-sky-400/30     bg-sky-400/5",
+  UAV:        "text-white        border-white/30        bg-white/5",
+  EMBEDDED:   "text-yellow-400  border-yellow-400/30  bg-yellow-400/5",
+  SOFTWARE:   "text-green-400   border-green-400/30   bg-green-400/5",
 };
 
 export default function MembersSection() {
@@ -60,11 +60,11 @@ export default function MembersSection() {
               THE TEAM
             </h2>
             <p className="text-gray-500 text-sm md:text-base font-light max-w-xs leading-relaxed text-left sm:text-right">
-              A small, focused group driving every decision from napkin sketch to maiden flight.
+              Engineers, programmers & innovators — building from napkin sketch to maiden flight.
             </p>
           </div>
 
-          {/* Card grid */}
+          {/* Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
             {members.map((m, i) => (
               <motion.div
@@ -78,28 +78,22 @@ export default function MembersSection() {
                 {/* Top glow line */}
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-                {/* Card body */}
                 <div className="flex flex-col flex-1 p-6 md:p-7 gap-5">
 
-                  {/* Avatar + index row */}
+                  {/* Avatar + index */}
                   <div className="flex items-center justify-between">
-                    {/* Avatar circle */}
-                    <div className="relative w-14 h-14 rounded-full bg-gradient-to-br from-white/10 to-white/5 border border-white/10 flex items-center justify-center flex-shrink-0 group-hover:border-white/20 transition-colors duration-300">
-                      <span className="text-lg font-black tracking-tight text-white/70 select-none">
+                    <div className="w-14 h-14 rounded-full bg-gradient-to-br from-white/10 to-white/5 border border-white/10 flex items-center justify-center group-hover:border-white/20 transition-colors duration-300">
+                      <span className="text-sm font-black tracking-tight text-white/70 select-none">
                         {m.initials}
                       </span>
                     </div>
-
-                    {/* Index number */}
                     <span className="text-4xl font-black text-white/8 select-none leading-none">
                       {m.index}
                     </span>
                   </div>
 
                   {/* Department badge */}
-                  <span
-                    className={`self-start text-[10px] font-bold tracking-widest px-2.5 py-1 rounded-full border ${deptColor[m.department] ?? "text-gray-400 border-gray-400/30"}`}
-                  >
+                  <span className={`self-start text-[10px] font-bold tracking-widest px-2.5 py-1 rounded-full border ${deptColor[m.department] ?? "text-gray-400 border-gray-400/30"}`}>
                     {m.department}
                   </span>
 
@@ -119,7 +113,6 @@ export default function MembersSection() {
                   </p>
                 </div>
 
-                {/* Bottom accent bar */}
                 <div className="h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent" />
               </motion.div>
             ))}
@@ -127,7 +120,7 @@ export default function MembersSection() {
 
           {/* Footer tag */}
           <p className="mt-14 md:mt-20 text-center text-gray-600 text-xs tracking-widest uppercase">
-            Recruiting · Join the ARC team — arc@email.com
+            Recruiting · Join ARC — ryuga.aerospace@gmail.com
           </p>
         </div>
       </FadeInSection>

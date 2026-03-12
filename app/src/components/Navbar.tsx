@@ -12,15 +12,15 @@ const NAV_TRANSITION = { duration: 1, ease: "easeOut" } as const;
 const MENU_VARIANTS = {
     hidden: { opacity: 0, y: "-100%" },
     visible: { opacity: 1, y: "0%", transition: { duration: 0.4, ease: "easeOut" } },
-    exit:    { opacity: 0, y: "-100%", transition: { duration: 0.3, ease: "easeIn" } },
+    exit: { opacity: 0, y: "-100%", transition: { duration: 0.3, ease: "easeIn" } },
 } as const;
 
 const NAV_LINKS = [
-    { href: "#home",       label: "HOME"       },
+    { href: "#home", label: "HOME" },
     { href: "#experience", label: "EXPERIENCE" },
-    { href: "#vision",     label: "VISION"     },
-    { href: "#projects",   label: "PROJECTS"   },
-    { href: "#members",    label: "TEAM"        },
+    { href: "#vision", label: "VISION" },
+    { href: "#projects", label: "PROJECTS" },
+    { href: "#members", label: "TEAM" },
 ] as const;
 
 export default function Navbar() {
@@ -45,7 +45,7 @@ export default function Navbar() {
                 </Link>
 
                 {/* Desktop Nav Links */}
-                <div className="hidden md:flex items-center gap-12 text-xs font-semibold tracking-[0.2em] text-black">
+                <div className="hidden md:flex items-center gap-12 text-sm font-semibold tracking-[0.2em] text-black">
                     {NAV_LINKS.map(({ href, label }) => (
                         <Link key={href} href={href} className="hover:text-gray-600 transition-colors duration-300">
                             {label}
@@ -54,8 +54,8 @@ export default function Navbar() {
                 </div>
 
                 {/* Desktop Action Button */}
-                <button className="hidden md:block px-8 py-3 rounded-full bg-white text-black font-bold tracking-widest text-xs hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] transition-all duration-300 transform hover:scale-105">
-                    EXPLORE
+                <button className="hidden md:block px-8 py-3 rounded-full bg-white text-black font-bold tracking-widest text-sm hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] transition-all duration-300 transform hover:scale-105">
+                    JOIN US
                 </button>
 
                 {/* Mobile Hamburger */}
@@ -90,7 +90,7 @@ export default function Navbar() {
                                     <Link
                                         href={href}
                                         onClick={close}
-                                        className="text-2xl font-black tracking-[0.3em] text-white hover:text-gray-400 transition-colors duration-300"
+                                        className="text-3xl font-black tracking-[0.3em] text-white hover:text-gray-400 transition-colors duration-300"
                                     >
                                         {label}
                                     </Link>
