@@ -49,13 +49,13 @@ export default function MembersSection() {
   return (
     <section
       id="members"
-      className="relative z-10 w-full min-h-screen pt-24 pb-16 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 bg-[#050505]/95 backdrop-blur-sm pointer-events-auto border-t border-white/5"
+      className="relative z-10 w-full pt-16 pb-12 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 md:min-h-screen bg-[#050505]/95 backdrop-blur-sm pointer-events-auto border-t border-white/5"
     >
       <FadeInSection>
         <div className="max-w-7xl mx-auto">
 
           {/* Heading */}
-          <div className="mb-12 md:mb-20 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <div className="mb-10 md:mb-20 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
             <h2 className="text-3xl sm:text-4xl md:text-6xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">
               THE TEAM
             </h2>

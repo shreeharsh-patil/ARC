@@ -33,14 +33,14 @@ export default function Navbar() {
                 initial={NAV_INITIAL}
                 animate={NAV_ANIMATE}
                 transition={NAV_TRANSITION}
-                className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 sm:px-6 md:px-8 py-3 md:py-6 pointer-events-auto"
+                className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-3 sm:px-6 md:px-8 py-2 sm:py-3 md:py-6 pointer-events-auto"
             >
                 {/* Logo */}
                 <Link href="/" onClick={close} className="cursor-pointer ml-1 sm:ml-4 md:ml-10">
                     <img
                         src="/logo-v2.png"
                         alt="ARC Logo"
-                        className="h-14 sm:h-16 md:h-24 lg:h-32 w-auto object-contain drop-shadow-xl"
+                        className="h-10 sm:h-16 md:h-24 lg:h-32 w-auto object-contain drop-shadow-xl"
                     />
                 </Link>
 

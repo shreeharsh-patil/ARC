@@ -24,7 +24,7 @@ export default function Home() {
       </div>
 
       {/* Experience Section */}
-      <section id="experience" className="relative z-10 w-full min-h-screen pt-24 pb-16 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 bg-[#050505]/95 backdrop-blur-sm pointer-events-auto">
+      <section id="experience" className="relative z-10 w-full pt-16 pb-12 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 md:min-h-screen bg-[#050505]/95 backdrop-blur-sm pointer-events-auto">
         <FadeInSection>
           <div className="max-w-7xl mx-auto">
             <h2 className="text-3xl sm:text-4xl md:text-6xl font-black tracking-widest mb-10 md:mb-16 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">
@@ -55,7 +55,7 @@ export default function Home() {
       </section>
 
       {/* Vision Section */}
-      <section id="vision" className="relative z-10 w-full min-h-screen pt-24 pb-16 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 bg-[#050505]/95 backdrop-blur-sm pointer-events-auto border-t border-white/5">
+      <section id="vision" className="relative z-10 w-full pt-16 pb-12 px-4 sm:px-6 md:pt-32 md:pb-24 md:px-8 md:min-h-screen bg-[#050505]/95 backdrop-blur-sm pointer-events-auto border-t border-white/5">
         <FadeInSection>
           <div className="max-w-7xl mx-auto">
             <h2 className="text-3xl sm:text-4xl md:text-6xl font-black tracking-widest mb-10 md:mb-16 text-transparent bg-clip-text bg-gradient-to-r from-gray-500 to-white">
