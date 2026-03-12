@@ -19,6 +19,8 @@ const NAV_LINKS = [
     { href: "#home",       label: "HOME"       },
     { href: "#experience", label: "EXPERIENCE" },
     { href: "#vision",     label: "VISION"     },
+    { href: "#projects",   label: "PROJECTS"   },
+    { href: "#members",    label: "TEAM"        },
 ] as const;
 
 export default function Navbar() {

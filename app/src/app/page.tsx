@@ -1,7 +1,9 @@
-import Spline from '@splinetool/react-spline/next';
+import Spline from '@splinetool/react-spline';
 import HeroOverlay from '../components/HeroOverlay';
 import InteractionBlocker from '../components/InteractionBlocker';
 import FadeInSection from '../components/FadeInSection';
+import ProjectsSection from '../components/ProjectsSection';
+import MembersSection from '../components/MembersSection';
 
 export default function Home() {
   return (
@@ -85,13 +87,19 @@ export default function Home() {
         </FadeInSection>
       </section>
 
+      {/* Projects Section */}
+      <ProjectsSection />
+
+      {/* Members Section */}
+      <MembersSection />
+
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/10 bg-[#050505] py-8 md:py-12 px-4 sm:px-6 md:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs md:text-sm text-center md:text-left gap-4 md:gap-0">
-          <p>© 2026 ASCEND TECHNOLOGIES. All rights reserved.</p>
+          <p>© 2026 ARC All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Twitter</a>
-            <a href="#" className="hover:text-white transition-colors">Instagram</a>
+            <a href="https://www.instagram.com/arc_pcce/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
             <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
           </div>
         </div>
