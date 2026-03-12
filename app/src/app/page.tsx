@@ -7,15 +7,6 @@ export default function Home() {
   return (
     <main className="relative min-h-screen w-screen overflow-x-hidden text-white font-[family-name:var(--font-geist-sans)] bg-[#050505] scroll-smooth">
 
-      <style>{`
-        a[href*="spline.design"] {
-          display: none !important;
-          opacity: 0 !important;
-          pointer-events: none !important;
-          visibility: hidden !important;
-        }
-      `}</style>
-
       {/* 3D Scene Background Element - Fixed In place */}
       <div className="fixed inset-0 w-full h-full z-0 pointer-events-auto">
         <InteractionBlocker>

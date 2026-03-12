@@ -3,12 +3,16 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 
+const NAV_INITIAL = { y: -50, opacity: 0 } as const;
+const NAV_ANIMATE = { y: 0, opacity: 1 } as const;
+const NAV_TRANSITION = { duration: 1, ease: "easeOut" } as const;
+
 export default function Navbar() {
     return (
         <motion.nav
-            initial={{ y: -50, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 1, ease: "easeOut" }}
+            initial={NAV_INITIAL}
+            animate={NAV_ANIMATE}
+            transition={NAV_TRANSITION}
             className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 pointer-events-auto"
         >
             {/* Logo */}
@@ -34,3 +38,4 @@ export default function Navbar() {
         </motion.nav>
     );
 }
+
