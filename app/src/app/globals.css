@@ -16,6 +16,22 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
+  /* Smooth momentum scrolling on iOS */
+  -webkit-overflow-scrolling: touch;
+  /* Prevent rubber-band overscroll that fights the fixed Spline background */
+  overscroll-behavior: none;
+}
+
+/* Ensure the hero takes up the real mobile viewport height (accounts for browser chrome) */
+@supports (height: 100dvh) {
+  #home {
+    height: 100dvh;
+  }
+}
+
+/* Tap highlight removal for interactive elements on mobile */
+button, a {
+  -webkit-tap-highlight-color: transparent;
 }
 
 .glass-panel {
