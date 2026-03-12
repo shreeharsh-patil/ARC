@@ -58,7 +58,7 @@ export default function Navbar() {
 
                 {/* Mobile Hamburger */}
                 <button
-                    className="md:hidden p-2 rounded-full bg-white/80 backdrop-blur-sm text-black pointer-events-auto"
+                    className="md:hidden p-2 rounded-full bg-[#050505]/80 backdrop-blur-sm text-white pointer-events-auto"
                     onClick={() => setMenuOpen((o) => !o)}
                     aria-label={menuOpen ? "Close menu" : "Open menu"}
                 >
@@ -75,7 +75,7 @@ export default function Navbar() {
                         initial="hidden"
                         animate="visible"
                         exit="exit"
-                        className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-white/96 backdrop-blur-xl md:hidden pointer-events-auto"
+                        className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#050505]/95 backdrop-blur-xl md:hidden pointer-events-auto"
                     >
                         <nav className="flex flex-col items-center gap-10">
                             {NAV_LINKS.map(({ href, label }, i) => (
@@ -88,7 +88,7 @@ export default function Navbar() {
                                     <Link
                                         href={href}
                                         onClick={close}
-                                        className="text-2xl font-black tracking-[0.3em] text-black hover:text-gray-400 transition-colors duration-300"
+                                        className="text-2xl font-black tracking-[0.3em] text-white hover:text-gray-400 transition-colors duration-300"
                                     >
                                         {label}
                                     </Link>
@@ -99,7 +99,7 @@ export default function Navbar() {
                                 initial={{ opacity: 0, y: 20 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.38, duration: 0.35 }}
-                                className="mt-4 px-10 py-4 rounded-full bg-black text-white font-bold tracking-widest text-sm hover:bg-gray-800 active:scale-95 transition-all duration-300"
+                                className="mt-4 px-10 py-4 rounded-full bg-white text-black font-bold tracking-widest text-sm hover:bg-gray-200 active:scale-95 transition-all duration-300"
                                 onClick={close}
                             >
                                 EXPLORE
