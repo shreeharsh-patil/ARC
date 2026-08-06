@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Spline, { type SplineApp } from "@splinetool/react-spline";
+import Spline from "@splinetool/react-spline";
+import type { Application } from "@splinetool/runtime";
 import InteractionBlocker from "./InteractionBlocker";
 
 /**
@@ -14,7 +15,7 @@ import InteractionBlocker from "./InteractionBlocker";
  * as the hero scrolls back into view.
  */
 export default function SceneBackground() {
-  const splineRef = useRef<SplineApp | null>(null);
+  const splineRef = useRef<Application | null>(null);
   const isVisibleRef = useRef(true);
   const [, setReady] = useState(false);
 
