@@ -174,9 +174,7 @@ export default function ProjectsSection() {
             ))}
           </div>
 
-          <p className="mt-14 md:mt-20 text-center text-gray-600 text-xs tracking-widest uppercase">
-            🏆 CONVERGE 3.0 Winners — 1st Place · AEROVISION Project · ARC 2026
-          </p>
+          
         </div>
       </FadeInSection>
     </section>

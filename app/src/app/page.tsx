@@ -1,6 +1,5 @@
-import Spline from '@splinetool/react-spline/next';
+import SceneBackground from '../components/SceneBackground';
 import HeroOverlay from '../components/HeroOverlay';
-import InteractionBlocker from '../components/InteractionBlocker';
 import FadeInSection from '../components/FadeInSection';
 import ProjectsSection from '../components/ProjectsSection';
 import MembersSection from '../components/MembersSection';
@@ -10,13 +9,7 @@ export default function Home() {
     <main className="relative min-h-screen w-screen overflow-x-hidden text-white font-[family-name:var(--font-geist-sans)] bg-[#050505] scroll-smooth">
 
       {/* 3D Scene Background Element - Fixed In place */}
-      <div className="fixed inset-0 w-full h-full z-0 pointer-events-auto fixed-scene">
-        <InteractionBlocker>
-          <Spline
-            scene="https://prod.spline.design/iGeoBXbagF2B1Smq/scene.splinecode"
-          />
-        </InteractionBlocker>
-      </div>
+      <SceneBackground />
 
       {/* Hero Overlay Section - Needs to take up the first viewport */}
       <div id="home" className="relative z-10 w-full h-screen pointer-events-none">
@@ -103,9 +96,8 @@ export default function Home() {
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/10 bg-[#050505] py-8 md:py-12 px-4 sm:px-6 md:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs md:text-sm text-center md:text-left gap-4 md:gap-0">
-          <p>© 2026 ARC — Advanced Rotorcraft Concepts. All rights reserved.</p>
+          <p>© 2026 ARC — Aerial Robotics Club. All rights reserved.</p>
           <div className="flex gap-6">
-            <a href="mailto:ryuga.aerospace@gmail.com" className="hover:text-white transition-colors">Contact</a>
             <a href="https://www.instagram.com/arc_pcce/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
             <a href="https://github.com/Adenferns" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
           </div>

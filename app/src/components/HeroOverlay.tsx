@@ -1,14 +1,10 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, MotionConfig, useReducedMotion } from "framer-motion";
 import { useMemo } from "react";
 import Navbar from "./Navbar";
 
-const stats = [
-    { value: "7+", label: "Projects" },
-    { value: "10", label: "Members"  },
-    { value: "3",  label: "Awards"   },
-];
+
 
 export default function HeroOverlay() {
     const shouldReduce = useReducedMotion();
@@ -16,7 +12,7 @@ export default function HeroOverlay() {
     const fade = useMemo(
         () =>
             (delay = 0) => ({
-                initial: shouldReduce ? {} : { opacity: 0, y: 24 },
+                initial: { opacity: 0, y: 24 },
                 animate: { opacity: 1, y: 0 },
                 transition: shouldReduce
                     ? { duration: 0 }
@@ -25,19 +21,10 @@ export default function HeroOverlay() {
         [shouldReduce]
     );
 
-    const statsAnim = useMemo(
-        () => ({
-            initial: shouldReduce ? {} : { opacity: 0, x: 30 },
-            animate: { opacity: 1, x: 0 },
-            transition: shouldReduce
-                ? { duration: 0 }
-                : { duration: 0.9, delay: 0.9, ease: "easeOut" as const },
-        }),
-        [shouldReduce]
-    );
+
 
     return (
-        <>
+        <MotionConfig reducedMotion="user">
             <Navbar />
 
             {/* ── Mobile layout: stacked at bottom-center ── */}
@@ -56,9 +43,9 @@ export default function HeroOverlay() {
                     {...fade(0.45)}
                     className="text-3xl font-black tracking-tight leading-none text-white drop-shadow-2xl text-center"
                 >
-                    ADVANCED<br />
+                    AERIAL<br />
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500">
-                        ROTORCRAFT
+                        ROBOTICS
                     </span>
                 </motion.h1>
 
@@ -70,25 +57,7 @@ export default function HeroOverlay() {
                     Pushing the boundaries of drone systems, autonomy &amp; aerospace innovation.
                 </motion.p>
 
-                {/* Trophy badge */}
-                <motion.div {...fade(0.65)} className="flex items-center justify-center">
-                    <span className="text-xs font-extrabold tracking-widest text-yellow-300 uppercase drop-shadow-[0_0_8px_rgba(253,224,71,0.6)]">
-                        🏆 CONVERGE 3.0 — 1st Place
-                    </span>
-                </motion.div>
 
-                {/* Stats row */}
-                <motion.div {...statsAnim} className="flex gap-2 w-full justify-center">
-                    {stats.map((s) => (
-                        <div
-                            key={s.label}
-                            className="flex flex-col items-center px-4 py-2.5 rounded-xl border border-white/20 bg-white/[0.08] backdrop-blur-md flex-1 max-w-[90px]"
-                        >
-                            <span className="text-xl font-black text-white leading-none">{s.value}</span>
-                            <span className="text-[10px] text-sky-300 tracking-widest uppercase mt-0.5 font-medium">{s.label}</span>
-                        </div>
-                    ))}
-                </motion.div>
 
                 {/* CTAs */}
                 <motion.div {...fade(0.8)} className="flex gap-2 pt-1 pointer-events-auto">
@@ -123,9 +92,9 @@ export default function HeroOverlay() {
                     {...fade(0.55)}
                     className="text-5xl md:text-7xl font-black tracking-tight leading-none text-white drop-shadow-2xl"
                 >
-                    ADVANCED<br />
+                    AERIAL<br />
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500">
-                        ROTORCRAFT
+                        ROBOTICS
                     </span>
                 </motion.h1>
 
@@ -153,45 +122,7 @@ export default function HeroOverlay() {
                 </motion.div>
             </div>
 
-            {/* Bottom-right: stats panel */}
-            <div className="hidden sm:flex absolute bottom-10 right-8 md:right-14 pointer-events-none select-none">
-                <motion.div {...statsAnim} className="flex flex-col gap-3">
 
-                    {/* Award badge */}
-                    <div className="flex items-center gap-2.5 justify-end mb-1">
-                        <span className="text-sm sm:text-base md:text-lg font-extrabold tracking-widest text-yellow-300 uppercase drop-shadow-[0_0_8px_rgba(253,224,71,0.6)]">
-                            🏆 CONVERGE 3.0 — 1st Place
-                        </span>
-                    </div>
-
-                    {/* Stats row */}
-                    <div className="flex gap-3">
-                        {stats.map((s) => (
-                            <div
-                                key={s.label}
-                                className="flex flex-col items-center px-6 py-4 rounded-xl border border-white/20 bg-white/[0.08] backdrop-blur-md"
-                            >
-                                <span className="text-2xl sm:text-3xl font-black text-white leading-none">{s.value}</span>
-                                <span className="text-[11px] text-sky-300 tracking-widest uppercase mt-1 font-medium">{s.label}</span>
-                            </div>
-                        ))}
-                    </div>
-
-                    {/* Scroll cue */}
-                    {!shouldReduce && (
-                        <motion.div
-                            animate={{ y: [0, 6, 0] }}
-                            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-                            className="flex items-center justify-end gap-2 mt-2 opacity-70"
-                        >
-                            <span className="text-[10px] tracking-widest text-white uppercase">Scroll</span>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-white">
-                                <path d="M12 5v14M5 12l7 7 7-7" />
-                            </svg>
-                        </motion.div>
-                    )}
-                </motion.div>
-            </div>
-        </>
+        </MotionConfig>
     );
 }

@@ -10,7 +10,7 @@ export default function FadeInSection({ children, delay = 0 }: { children: React
 
     const viewport = useMemo(() => ({ once: true, margin: "-80px" as const }), []);
 
-    const initial = shouldReduce ? {} : { opacity: 0, y: 30 };
+    const initial = { opacity: 0, y: 30 };
     const transition = shouldReduce
         ? { duration: 0 }
         : { duration: 0.75, delay, ease: EASE };

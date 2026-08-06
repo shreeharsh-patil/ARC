@@ -120,7 +120,7 @@ export default function MembersSection() {
 
           {/* Footer tag */}
           <p className="mt-14 md:mt-20 text-center text-gray-600 text-xs tracking-widest uppercase">
-            Recruiting · Join ARC — ryuga.aerospace@gmail.com
+            Recruiting · Join ARC
           </p>
         </div>
       </FadeInSection>

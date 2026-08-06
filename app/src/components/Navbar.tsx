@@ -33,14 +33,14 @@ export default function Navbar() {
                 initial={NAV_INITIAL}
                 animate={NAV_ANIMATE}
                 transition={NAV_TRANSITION}
-                className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-3 sm:px-6 md:px-8 py-2 sm:py-3 md:py-6 pointer-events-auto"
+                className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-3 sm:px-6 md:px-8 pt-1 pb-2 sm:pt-1 sm:pb-3 md:pt-2 md:pb-6 pointer-events-auto"
             >
                 {/* Logo */}
                 <Link href="/" onClick={close} className="cursor-pointer ml-1 sm:ml-4 md:ml-10">
                     <img
                         src="/logo-v2.png"
                         alt="ARC Logo"
-                        className="h-10 sm:h-16 md:h-24 lg:h-32 w-auto object-contain drop-shadow-xl"
+                        className="h-20 sm:h-20 md:h-24 lg:h-32 w-auto object-contain drop-shadow-xl"
                     />
                 </Link>
 
@@ -52,11 +52,6 @@ export default function Navbar() {
                         </Link>
                     ))}
                 </div>
-
-                {/* Desktop Action Button */}
-                <button className="hidden md:block px-8 py-3 rounded-full bg-white text-black font-bold tracking-widest text-sm hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] transition-all duration-300 transform hover:scale-105">
-                    JOIN US
-                </button>
 
                 {/* Mobile Hamburger */}
                 <button
@@ -77,7 +72,7 @@ export default function Navbar() {
                         initial="hidden"
                         animate="visible"
                         exit="exit"
-                        className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#050505]/95 backdrop-blur-xl md:hidden pointer-events-auto"
+                        className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#050505] md:hidden pointer-events-auto"
                     >
                         <nav className="flex flex-col items-center gap-10">
                             {NAV_LINKS.map(({ href, label }, i) => (
