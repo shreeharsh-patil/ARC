@@ -5,36 +5,44 @@ import FadeInSection from "./FadeInSection";
 
 const members = [
   {
-    name: "Aden Fernandes",
-    role: "Deep Learning & AI Engineer",
-    department: "AI / CV",
-    bio: "Specialises in deep learning for computer vision and autonomous navigation systems. Core contributor to the GPS-denied and SAR drone projects.",
-    initials: "AF",
-    index: "01",
-  },
-  {
-    name: "Yash Shaw",
+    name: "Kenneth Almeida",
     role: "Aerospace & UAV Engineer",
     department: "UAV",
     bio: "Expert in autonomous systems and sensor fusion. Leads UAV aerodynamics, control system design, and flight-testing operations.",
-    initials: "YS",
+    initials: "KA",
+    index: "01",
+  },
+  {
+    name: "Shreeharsh Patil",
+    role: "AI & Computer Vision Lead",
+    department: "AI / CV",
+    bio: "Specialises in deep learning for computer vision and autonomous navigation systems. Core contributor to the GPS-denied and SAR drone projects.",
+    initials: "SP",
     index: "02",
   },
   {
-    name: "Alister Fernandes",
+    name: "Ayush Shinde",
     role: "Robotics Lead",
     department: "EMBEDDED",
     bio: "Drives PCB design and embedded systems development across all ARC platforms. Ensures tight hardware-software integration on every build.",
-    initials: "AlF",
+    initials: "AS",
     index: "03",
   },
   {
-    name: "Snidon Andrade",
+    name: "Abhishek Paste",
     role: "Software Engineer",
     department: "SOFTWARE",
     bio: "Full-stack development and system integration. Builds the ground-control interfaces and data pipelines supporting ARC's drone fleet.",
-    initials: "SA",
+    initials: "AP",
     index: "04",
+  },
+  {
+    name: "Kori Hrushikesh",
+    role: "Aerospace & UAV Engineer",
+    department: "UAV",
+    bio: "Drives sensor fusion and flight dynamics across ARC's UAV platforms, from control-system design through flight testing.",
+    initials: "KH",
+    index: "05",
   },
 ];
 
@@ -65,7 +73,7 @@ export default function MembersSection() {
           </div>
 
           {/* Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 md:gap-6">
             {members.map((m, i) => (
               <motion.div
                 key={m.index}

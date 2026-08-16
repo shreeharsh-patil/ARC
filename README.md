@@ -208,10 +208,11 @@ arc_ws/src/ARC/
 
 ## 👨‍🚀 Engineering Leadership & Team
 
-- **Aden Fernandes** — AI & Computer Vision Lead
-- **Yash Shaw** — Aerospace & UAV Structural Engineer
-- **Alister Fernandes** — Robotics & Embedded Systems Lead
-- **Snidon Andrade** — Software & Flight Stack Engineer
+- **Kenneth Almeida** — Aerospace & UAV Structural Engineer
+- **Shreeharsh Patil** — AI & Computer Vision Lead
+- **Ayush Shinde** — Robotics & Embedded Systems Lead
+- **Abhishek Paste** — Software & Flight Stack Engineer
+- **Kori Hrushikesh** — Aerospace & UAV Engineer
 
 ---
 
